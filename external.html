@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartCraft — Everyday Storefront</title>
+  <link rel="stylesheet" href="external.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Cart<span>Craft</span></a>
+
+      <form class="search-form" action="#" method="get" onsubmit="return false;">
+        <label for="search-input" class="sr-only">Search catalog</label>
+        <input id="search-input" type="search" placeholder="What are you looking for?" />
+        <button type="submit">Find</button>
+      </form>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#catalog">Catalog</a>
+        <a href="#deals">Deals</a>
+        <a href="#account">Account</a>
+        <a href="#bag" class="bag-pill">Bag (0)</a>
+      </nav>
+    </div>
+
+    <div class="category-strip" role="navigation" aria-label="Categories">
+      <button type="button" class="chip active">Featured</button>
+      <button type="button" class="chip">Audio &amp; Tech</button>
+      <button type="button" class="chip">Footwear</button>
+      <button type="button" class="chip">Workspace</button>
+      <button type="button" class="chip">Living</button>
+      <button type="button" class="chip">Reading</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="deals" class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">New Season Drop</span>
+        <h1>Gear built for work, movement, and quiet nights.</h1>
+        <p>Curated picks with transparent pricing, fast dispatch, and easy 14-day returns.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn-primary">Browse Catalog</a>
+          <a href="#footer-info" class="btn-ghost">Shipping Info</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="section-heading">
+        <h2>Popular Picks</h2>
+        <span class="result-count">6 items</span>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="media">
+            <span class="tag">-20%</span>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80" alt="Wireless over-ear headphones" />
+          </div>
+          <div class="card-body">
+            <p class="meta">Audio &amp; Tech · 4.6 ★</p>
+            <h3>Studio Over-Ear Headphones</h3>
+            <div class="price-row">
+              <strong class="price">₹1,499</strong>
+              <button type="button" class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80" alt="Red athletic running sneakers" />
+          </div>
+          <div class="card-body">
+            <p class="meta">Footwear · 4.8 ★</p>
+            <h3>RoadRunner Mesh Sneakers</h3>
+            <div class="price-row">
+              <strong class="price">₹1,999</strong>
+              <button type="button" class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="media">
+            <span class="tag">Top Rated</span>
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80" alt="Slim silver laptop on desk" />
+          </div>
+          <div class="card-body">
+            <p class="meta">Workspace · 4.7 ★</p>
+            <h3>AeroBook 14 Laptop</h3>
+            <div class="price-row">
+              <strong class="price">₹45,999</strong>
+              <button type="button" class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" alt="Minimalist smartwatch" />
+          </div>
+          <div class="card-body">
+            <p class="meta">Audio &amp; Tech · 4.4 ★</p>
+            <h3>PulseBand Smartwatch</h3>
+            <div class="price-row">
+              <strong class="price">₹2,499</strong>
+              <button type="button" class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=80" alt="Warm living room interior decor" />
+          </div>
+          <div class="card-body">
+            <p class="meta">Living · 4.5 ★</p>
+            <h3>Nordic Room Accent Set</h3>
+            <div class="price-row">
+              <strong class="price">₹899</strong>
+              <button type="button" class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=500&q=80" alt="Stack of reference books" />
+          </div>
+          <div class="card-body">
+            <p class="meta">Reading · 4.9 ★</p>
+            <h3>Foundations Study Bundle</h3>
+            <div class="price-row">
+              <strong class="price">₹499</strong>
+              <button type="button" class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer-info" class="site-footer">
+    <div class="footer-inner">
+      <p>CartCraft Demo Storefront · Built for Web Design Practice</p>
+      <a href="#top">Return to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
